@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Known-truth means over 20 seeds, each averaging 18 conditions.
+Lower is better; $U=\rho+\delta$. Seed quartiles are archived.}
+\label{tab:truth}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & $\rho$ & $\delta$ & $U$ \\
+\midrule
+LS-EOG & \TruEogregRho{} & \TruEogregDelta{} & \TruEogregU{} \\
+\addlinespace
+\textbf{Oracle GEVD}, $k=4$ & \TruOracleRho{} & \TruOracleDelta{} & \TruOracleU{} \\
+\textbf{Oracle GEVD}, $k=12$ & \TruOveraggRho{} & \TruOveraggDelta{} & \TruOveraggU{} \\
+\addlinespace
+Uniform GEVD & \TruUnigevdRho{} & \TruUnigevdDelta{} & \TruUnigevdU{} \\
+Raw & \TruRawRho{} & \TruRawDelta{} & \TruRawU{} \\
+Random rank, $k=4$ & \TruRandfourRho{} & \TruRandfourDelta{} & \TruRandfourU{} \\
+Guarded GEVD & \TruGuagevdRho{} & \TruGuagevdDelta{} & \TruGuagevdU{} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,7 @@
+command: PYTHONPYCACHEPREFIX='/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/EyeBCI/python_cache' PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /opt/miniconda3/bin/python3.13 '/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/EyeBCI/run_validation.py' --out '{OUT}'
+seed: 2026090201
+purpose: Independent exploratory geometry control and aligned HEOG energy, 20 seeds x 11 subjects x 4 arms x 1000 null permutations
+
+# --- adapter-local resolved ---
+resolved_command: PYTHONPYCACHEPREFIX='/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/EyeBCI/python_cache' PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /opt/miniconda3/bin/python3.13 '/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/EyeBCI/run_validation.py' --out '/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/EyeBCI/experiments/EXP001-geometry/runs/r0003'
+out_dir: /Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/EyeBCI/experiments/EXP001-geometry/runs/r0003

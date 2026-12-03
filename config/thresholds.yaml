@@ -1,0 +1,580 @@
+{
+  "guard_s": {
+    "value": 0.4,
+    "unit": "s on either side of an ocular event",
+    "source": "Guarded-control addendum (2026-07-27), section 3 sets 0.4 s to twice the covariance half-window. Analysis plan amendment v1.2 reuses it.",
+    "used_in": [
+      "src/data/ocular_null.py (guard_s: float = 0.4)",
+      "src/data/shared_audit.py (guard_s: float = 0.4)",
+      "src/data/mechanism_sim.py (GUARD_S = 0.4)"
+    ],
+    "fixed_on": "2026-07-27"
+  },
+  "half_window_s": {
+    "value": 0.2,
+    "unit": "s on either side of an event",
+    "source": "Guarded-control addendum (2026-07-27), section 3, and analysis plan amendment v1.2 section A. The covariance implementation cites ABCD Table 3 (mean blink duration 0.197 ± 0.041 s).",
+    "used_in": [
+      "src/data/ocular_null.py (half_window_s: float = 0.2)",
+      "src/data/shared_audit.py (half_window_s: float = 0.2)",
+      "src/data/ocular_supervision.py (half_window_s: float = 0.2)",
+      "src/data/full_label_audit.py (HALF_WINDOW_S = 0.2)",
+      "scripts/run_erpcore_confirm.py (HALF_WINDOW_S = 0.2)",
+      "src/data/mechanism_sim.py (HALF_WINDOW_S = 0.2)",
+      "src/method/ocular_cov.py (half_win_s: float = 0.2)",
+      "src/data/subject.py (half_win_s=0.2)",
+      "src/data/subject.py (half_window_s=0.2)",
+      "src/data/subject.py (\"half_window_s\": 0.2)",
+      "scripts/run_surrogate_energy_removal.py (HALF_WINDOW_S)",
+      "run_validation.py (energy_cov event alignment and covariance)"
+    ],
+    "fixed_on": "2026-07-27"
+  },
+  "equivalence_band": {
+    "value": 0.01,
+    "unit": "absolute AUROC excess",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (EQUIVALENCE_BAND)",
+      "scripts/run_eyebci_full_label_audit.py (direct contrast)",
+      "scripts/run_eyebci_shared_audit.py (direct contrast)",
+      "build_fig2.py (reference band)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section EXP003; Analysis plan amendment v1.3 section B.3 and v1.5. No external source recorded.",
+    "fixed_on": "2026-09-02"
+  },
+  "erp_retention_uv": {
+    "value": 0.63,
+    "unit": "microvolts; lower boundary is negative",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (RETENTION_MARGIN_UV)",
+      "build_fig2.py (dashed reference line)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02), ERP CORE section, and amendment v1.3 section B.3. The plan records 0.63 µV as about 10% of the 6.29 µV P3 mean amplitude reported by Kappenman et al. (2021).",
+    "fixed_on": "2026-09-02"
+  },
+  "bnci_noninferiority_margin": {
+    "value": 0.01,
+    "unit": "absolute balanced accuracy",
+    "used_in": [
+      "scripts/run_bnci_retention.py (NI_MARGIN)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section EXP005 and Analysis plan amendment v1.2 section B; fixed in the analysis plan before the run; no external source recorded.",
+    "fixed_on": "2026-09-02"
+  },
+  "erp_min_confirm_n": {
+    "value": 30,
+    "unit": "participants",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (MIN_CONFIRM_N)",
+      "scripts/run_erpcore_replication.py (PREREGISTERED_CONFIRMATORY_MIN_N)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section EXP006 and Analysis plan amendment v1.3 section B.3 specified the confirmation minimum. Analysis plan amendment v1.4a permitted exploratory replication below that minimum. No external source recorded. There is no public preregistration. The constant name is historical.",
+    "fixed_on": "2026-09-02"
+  },
+  "erp_replication_min_n": {
+    "value": 1,
+    "unit": "participants; runtime placeholder",
+    "used_in": [
+      "scripts/run_erpcore_replication.py (REPLICATION_MIN_N)"
+    ],
+    "source": "Analysis plan amendment v1.4a; the recorded ERP replication run configuration stores 1 for the runtime floor. The confirmatory reporting minimum remains 30.",
+    "fixed_on": "2026-09-06"
+  },
+  "minimum_trials_per_class": {
+    "value": 5,
+    "unit": "trials per class in a stratum, or ocular events per group for covariance",
+    "used_in": [
+      "src/data/subject.py (MIN_BLINK_SEG)"
+    ],
+    "source": "Stratified ERP plan (2026-09-17), section 1.4 uses the existing MIN_BLINK_SEG instrument threshold; no external source recorded.",
+    "fixed_on": "2026-09-17"
+  },
+  "k_numerator": {
+    "value": 6,
+    "unit": "removed components at reference channel count",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (K_RULE_NUMERATOR)",
+      "scripts/run_eyebci_full_label_audit.py (SELECTED_K)",
+      "scripts/run_eyebci_shared_audit.py (SELECTED_K)",
+      "scripts/run_bnci_retention.py (SELECTED_K)",
+      "scripts/run_mechanism_grid.py (SELECTED_K)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section 0; cross-corpus rule with no external source recorded.",
+    "fixed_on": "2026-09-02"
+  },
+  "k_denominator": {
+    "value": 46,
+    "unit": "reference EEG channels",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (K_RULE_DENOMINATOR)",
+      "scripts/run_bnci_retention.py (SELECTED_K)",
+      "scripts/run_mechanism_grid.py (SELECTED_K)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section 0; cross-corpus rule with no external source recorded.",
+    "fixed_on": "2026-09-02"
+  },
+  "erp_measure_s": {
+    "value": [
+      0.3,
+      0.6
+    ],
+    "unit": "s from stimulus at Pz",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (MEASURE_S)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section EXP006 uses ERP CORE's P3 measurement window.",
+    "fixed_on": "2026-09-02"
+  },
+  "bootstrap_seed": {
+    "value": 2026090299,
+    "unit": "integer seed",
+    "used_in": [
+      "scripts/run_eyebci_full_label_audit.py (BOOTSTRAP_SEED)",
+      "scripts/run_eyebci_shared_audit.py (BOOTSTRAP_SEED)",
+      "scripts/run_bnci_retention.py (BOOTSTRAP_SEED)",
+      "scripts/run_iclabel_refconsistent.py (ICA_RANDOM_STATE)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section 6; Geometry validation plan (2026-09-16), item 5; stratified ERP plan section 1.5; ICA plan section 1.2.",
+    "fixed_on": "2026-09-02"
+  },
+  "signflip_monte_carlo": {
+    "value": 100000,
+    "unit": "draws",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (SIGNFLIP_MONTE_CARLO)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section 6; used above 20 participants.",
+    "fixed_on": "2026-09-02"
+  },
+  "signflip_exact_max_n": {
+    "value": 20,
+    "unit": "participants",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (SIGNFLIP_EXACT_MAX_N)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section 6; at or below this count enumerate all signs.",
+    "fixed_on": "2026-09-02"
+  },
+  "erp_family_alpha": {
+    "value": 0.05,
+    "unit": "probability",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (FAMILY_ALPHA)"
+    ],
+    "source": "Analysis plan amendment v1.3 section B.1 records two ERP CORE contrasts under Holm correction.",
+    "fixed_on": "2026-09-05"
+  },
+  "retention_alpha": {
+    "value": 0.05,
+    "unit": "one-sided p-value",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (RETENTION_ALPHA)",
+      "src/eval/attribution.py (task_noninferiority)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) sections EXP005 and EXP006.",
+    "fixed_on": "2026-09-02"
+  },
+  "bnci_ocular_robust_sd": {
+    "value": 3.0,
+    "unit": "robust standard deviations",
+    "used_in": [
+      "scripts/run_bnci_retention.py (EOG_THRESHOLD_ROBUST_SD)"
+    ],
+    "source": "Analysis plan amendment v1.2 section B.3 specifies the cutoff, which amendment v1.2d repeats.",
+    "fixed_on": "2026-09-03"
+  },
+  "bnci_chance": {
+    "value": 0.25,
+    "unit": "balanced accuracy",
+    "used_in": [
+      "scripts/run_bnci_retention.py (CHANCE)"
+    ],
+    "source": "Analysis plan amendment v1.2 section B.2 records the 0.25 chance level for four classes.",
+    "fixed_on": "2026-09-03"
+  },
+  "ica_eye_probability": {
+    "value": 0.8,
+    "unit": "component probability",
+    "used_in": [
+      "scripts/run_iclabel_refconsistent.py (EYE_PROB_MIN)"
+    ],
+    "source": "ICA plan, section 1.4, eye-only exclusion rule.",
+    "fixed_on": "2026-09-17"
+  },
+  "probe_null_permutations": {
+    "value": 1000,
+    "unit": "per participant and arm",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (N_PERMUTATIONS)",
+      "scripts/run_eyebci_full_label_audit.py",
+      "scripts/run_eyebci_shared_audit.py",
+      "run_validation.py",
+      "src/eval/calibrated_probe.py (n_permutations: int = 1000)",
+      "run_validation.py (n_permutations=1000)",
+      "scripts/run_eyebci_full_label_audit.py (if n_permutations != 1000:)",
+      "scripts/run_eyebci_shared_audit.py (if n_permutations != 1000:)"
+    ],
+    "source": "Analysis plan (frozen 2026-09-02) section 6 and the recorded Eye-BCI and ERP run configurations.",
+    "fixed_on": "2026-09-02"
+  },
+  "event_seed_first": {
+    "value": 2026090201,
+    "unit": "integer seed",
+    "source": "Analysis plan (frozen 2026-09-02) section 6; Analysis plan amendment v1.5 lists the inclusive seed range.",
+    "used_in": [
+      "scripts/run_eyebci_full_label_audit.py (2026090201)",
+      "scripts/run_eyebci_shared_audit.py (2026090201)",
+      "scripts/run_mechanism_grid.py (2026090201)",
+      "scripts/run_bnci_retention.py (2026090201)"
+    ],
+    "fixed_on": "2026-09-02"
+  },
+  "event_seed_last": {
+    "value": 2026090220,
+    "unit": "inclusive integer seed",
+    "source": "Analysis plan (frozen 2026-09-02) section 6; Analysis plan amendment v1.5.",
+    "used_in": [
+      "scripts/run_eyebci_full_label_audit.py",
+      "scripts/run_eyebci_shared_audit.py",
+      "scripts/run_mechanism_grid.py"
+    ],
+    "fixed_on": "2026-09-02"
+  },
+  "gevd_regularization": {
+    "value": 1e-05,
+    "unit": "dimensionless diagonal loading factor",
+    "source": "Analysis plan amendment v1.3 section A.2 records diagonal loading of 1e-5.",
+    "used_in": [
+      "src/method/matched_projection.py (regularization: float = 1e-5)",
+      "src/method/ocular_projection.py (reg: float = 1e-5)",
+      "src/eval/task_decoder.py (regularization: float = 1e-5)",
+      "scripts/run_bnci_retention.py"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "simulation_null_permutations": {
+    "value": 250,
+    "unit": "per cell and arm",
+    "source": "Analysis plan amendment v1.2c and the recorded simulation run configuration.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "simulation_mechanism_rho": {
+    "value": 0.7,
+    "unit": "Spearman rho",
+    "source": "Analysis plan amendment v1.2 section A.8 specifies the numerical Spearman rho threshold.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "simulation_mechanism_alpha": {
+    "value": 0.05,
+    "unit": "probability",
+    "source": "Analysis plan amendment v1.2 section A.8 specifies the numerical p-value threshold for the Spearman tests.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "simulation_utility_delta": {
+    "value": 0.05,
+    "unit": "absolute rate change",
+    "source": "Analysis plan (frozen 2026-09-02) section EXP004 specifies five percentage points. Analysis plan amendment v1.2 section A.8 repeats the threshold.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py"
+    ],
+    "fixed_on": "2026-09-02"
+  },
+  "event_detector_z": {
+    "value": 6.0,
+    "unit": "robust z",
+    "source": "Stratified ERP plan, detector definition in section 1.2.",
+    "used_in": [
+      "src/data/ocular_supervision.py (z_threshold: float = 6.0)"
+    ],
+    "fixed_on": "2026-09-17"
+  },
+  "event_detector_min_distance_s": {
+    "value": 0.3,
+    "unit": "s",
+    "source": "Stratified ERP plan, detector definition in section 1.2.",
+    "used_in": [
+      "src/data/ocular_supervision.py (min_distance_s: float = 0.3)"
+    ],
+    "fixed_on": "2026-09-17"
+  },
+  "bad_channel_correlation": {
+    "value": 0.4,
+    "unit": "correlation",
+    "source": "Bad-channel detection protocol (2026-07-27), section 3 adopts the PREP threshold.",
+    "used_in": [
+      "src/data/badchan.py (CORRELATION_THRESHOLD = 0.40)"
+    ],
+    "fixed_on": "2026-07-27"
+  },
+  "bad_channel_window_fraction": {
+    "value": 0.01,
+    "unit": "fraction of windows",
+    "source": "Bad-channel detection protocol (2026-07-27), section 3 adopts the PREP threshold.",
+    "used_in": [
+      "src/data/badchan.py (BAD_WINDOW_FRACTION = 0.01)"
+    ],
+    "fixed_on": "2026-07-27"
+  },
+  "bad_channel_window_s": {
+    "value": 1.0,
+    "unit": "s",
+    "source": "Bad-channel detection protocol (2026-07-27), section 3 adopts the PREP window.",
+    "used_in": [
+      "src/data/badchan.py (CORRELATION_WINDOW_S = 1.0)"
+    ],
+    "fixed_on": "2026-07-27"
+  },
+  "simulation_occupancy": {
+    "value": [
+      0.02,
+      0.1,
+      0.2
+    ],
+    "unit": "fraction",
+    "source": "Analysis plan amendment v1.2 (known-truth simulation), and the recorded simulation run configuration.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py (OCCUPANCIES = (0.02, 0.10, 0.20))"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "simulation_sd_ratios": {
+    "value": [
+      1.0,
+      3.0,
+      10.0
+    ],
+    "unit": "ocular/background SD",
+    "source": "Analysis plan amendment v1.2 (known-truth simulation), and the recorded simulation run configuration.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py (SD_RATIOS = (1.0, 3.0, 10.0))"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "simulation_association": {
+    "value": [
+      0.0,
+      0.5
+    ],
+    "unit": "dimensionless",
+    "source": "Analysis plan amendment v1.2 (known-truth simulation), and the recorded simulation run configuration.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py (ASSOCIATIONS = (0.0, 0.5))"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "simulation_oracle_high_rank": {
+    "value": 12,
+    "unit": "components",
+    "source": "Analysis plan amendment v1.2 (known-truth simulation), and the recorded simulation run configuration.",
+    "used_in": [
+      "scripts/run_mechanism_grid.py (OVERAGGRESSIVE_K = 12)"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "bnci_decoder_band_hz": {
+    "value": [
+      8.0,
+      30.0
+    ],
+    "unit": "Hz",
+    "source": "Analysis plan amendment v1.2 section B and the recorded BNCI run configuration.",
+    "used_in": [
+      "scripts/run_bnci_retention.py (BAND_HZ = (8.0, 30.0))"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "bnci_window_s": {
+    "value": [
+      0.5,
+      2.5
+    ],
+    "unit": "s after cue",
+    "source": "Analysis plan amendment v1.2 section B and the recorded BNCI run configuration.",
+    "used_in": [
+      "scripts/run_bnci_retention.py (WINDOW_S = (0.5, 2.5))"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "bnci_cue_offset_s": {
+    "value": 2.0,
+    "unit": "s",
+    "source": "Analysis plan amendment v1.2d specifies the two-second offset from trial start to cue onset.",
+    "used_in": [
+      "scripts/run_bnci_retention.py (CUE_OFFSET_S = 2.0)"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "bnci_csp_pairs": {
+    "value": 3,
+    "unit": "pairs per one-versus-rest decoder",
+    "source": "Analysis plan amendment v1.2 section B.2 specifies three CSP pairs. Amendment v1.2d clarifies that this count applies to each one-versus-rest decoder.",
+    "used_in": [
+      "scripts/run_bnci_retention.py (N_CSP_PAIRS = 3)"
+    ],
+    "fixed_on": "2026-09-03"
+  },
+  "erp_baseline_s": {
+    "value": [
+      -0.2,
+      0.0
+    ],
+    "unit": "s relative to stimulus",
+    "source": "ERP implementation record (2026-09-05), baseline window in the ERP CORE measurement specification.",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (BASELINE_S = (-0.2, 0.0))"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "erp_response_window_s": {
+    "value": [
+      0.2,
+      1.0
+    ],
+    "unit": "s",
+    "source": "ERP implementation record (2026-09-05), correct-response inclusion window.",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (RESPONSE_WINDOW_S = (0.2, 1.0))"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "erp_stimulus_shift_s": {
+    "value": 0.026,
+    "unit": "s",
+    "source": "The 2026-09-05 ERP implementation record lists 26 ms. The same-day I/O record reports the fixed 26 ms constant.",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (STIMULUS_EVENT_SHIFT_S = 0.026)"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "erp_resample_hz": {
+    "value": 256.0,
+    "unit": "Hz",
+    "source": "ERP implementation record (2026-09-05), preprocessing description.",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (ANALYSIS_SFREQ_HZ = 256.0)"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "eyebci_resample_hz": {
+    "value": 250.0,
+    "unit": "Hz",
+    "source": "Eye-BCI data baseline preprocessing code and manuscript section 3.1.",
+    "used_in": [
+      "scripts/fetch_prep.py (FS_TARGET = 250.0)"
+    ],
+    "fixed_on": "not recorded"
+  },
+  "eyebci_trial_start_s": {
+    "value": 1.0,
+    "unit": "s after cue",
+    "source": "Analysis plan amendment v1.3 section A.2 records the 1.0 s epoch start.",
+    "used_in": [
+      "scripts/run_eyebci_full_label_audit.py (TMIN = 1.0)",
+      "scripts/run_eyebci_shared_audit.py (TMIN = 1.0)"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "eyebci_trial_end_s": {
+    "value": 4.0,
+    "unit": "s after cue",
+    "source": "Analysis plan amendment v1.3 section A.2 records the 4.0 s epoch end.",
+    "used_in": [
+      "scripts/run_eyebci_full_label_audit.py (TMAX = 4.0)",
+      "scripts/run_eyebci_shared_audit.py (TMAX = 4.0)"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "eeg_bandpass_hz": {
+    "value": [
+      0.1,
+      45.0
+    ],
+    "unit": "Hz",
+    "source": "ERP implementation record (2026-09-05) records the 0.1–45 Hz band shared with Eye-BCI preprocessing.",
+    "used_in": [
+      "scripts/fetch_prep.py (BP_LOW, BP_HIGH = 0.1, 45.0)",
+      "scripts/run_erpcore_confirm.py (BANDPASS_HZ = (0.1, 45.0))"
+    ],
+    "fixed_on": "2026-09-05"
+  },
+  "eye_energy_direction_min": {
+    "value": 8,
+    "unit": "participants",
+    "used_in": [
+      "scripts/run_surrogate_energy_removal.py (DIRECTION_AGREEMENT_MIN)"
+    ],
+    "source": "Analysis plan amendment v1.3 section A.6.",
+    "fixed_on": "2026-09-05"
+  },
+  "eye_energy_family_alpha": {
+    "value": 0.05,
+    "unit": "probability",
+    "used_in": [
+      "scripts/run_surrogate_energy_removal.py (FAMILY_ALPHA)"
+    ],
+    "source": "Analysis plan amendment v1.3 section A.6.",
+    "fixed_on": "2026-09-05"
+  },
+  "bootstrap_resamples": {
+    "value": 20000,
+    "unit": "resamples",
+    "source": "Analysis plan (frozen 2026-09-02) section 6, geometry plan item 5, and the recorded ERP, Eye-BCI and BNCI run configurations.",
+    "used_in": [
+      "src/eval/attribution.py (n_resamples: int = 20_000)",
+      "scripts/run_eyebci_full_label_audit.py (BOOTSTRAP_RESAMPLES)",
+      "scripts/run_eyebci_shared_audit.py (BOOTSTRAP_RESAMPLES)",
+      "scripts/run_bnci_retention.py (BOOTSTRAP_RESAMPLES)"
+    ],
+    "fixed_on": "2026-09-02"
+  },
+  "k_minimum": {
+    "value": 1,
+    "unit": "components",
+    "source": "Analysis plan (frozen 2026-09-02) section 0 specifies max(1, round(6C/46)).",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (max(1, int(round()",
+      "scripts/run_bnci_retention.py (max(1, int(round()",
+      "scripts/run_mechanism_grid.py (max(1, int(round()"
+    ],
+    "fixed_on": "2026-09-02"
+  },
+  "erp_min_correct_stimuli": {
+    "value": 5,
+    "unit": "stimuli",
+    "source": "ERP CORE replication subject preparation, preanalysis screen.",
+    "used_in": [
+      "scripts/run_erpcore_confirm.py (if len(starts) < 5:)"
+    ],
+    "fixed_on": "not recorded"
+  },
+  "bnci_min_ocular_samples": {
+    "value": 100,
+    "unit": "samples",
+    "source": "Archived BNCI calibration implementation, minimum size for the ocular subset covariance.",
+    "used_in": [
+      "scripts/run_bnci_retention.py (if int(mask.sum()) < 100:)"
+    ],
+    "fixed_on": "not recorded"
+  },
+  "ica_fit_band_hz": {
+    "value": [
+      1.0,
+      100.0
+    ],
+    "unit": "Hz",
+    "source": "ICA plan section 1.2 and the recorded ICA run conditions.",
+    "used_in": [
+      "scripts/run_iclabel_refconsistent.py (ICLABEL_BAND_HZ = (1.0, 100.0))"
+    ],
+    "fixed_on": "2026-09-17"
+  }
+}

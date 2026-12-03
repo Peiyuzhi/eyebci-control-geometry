@@ -1,0 +1,3 @@
+-r requirements-eeg.txt
+# The ERP synthetic fixture exports BrainVision using this optional MNE backend.
+pybv

@@ -1,0 +1,4 @@
+-r requirements.txt
+mne==1.12.1
+# Eye-BCI preprocessing imports pandas. The run records do not give its version.
+pandas

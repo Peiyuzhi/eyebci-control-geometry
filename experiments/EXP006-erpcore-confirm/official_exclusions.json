@@ -1,0 +1,16 @@
+{
+  "paradigm": "P3",
+  "source_file": "P3_Subject_Summary.xlsx",
+  "source_sha256": "063b26a665e3cf27bf5dd604d2273a0a71a8999e2f2f009684a00efba0ac8bcd",
+  "excluded_subjects": [6, 9, 10, 30, 35, 40],
+  "_transcription_note": "逐格抄自官方 P3_Subject_Summary.xlsx 的 'Reason Rejected' 非空行；该表自记 Total # Subs = 34 = 40 - 6，与本清单一致。理由码：AR = over 25% trials rejected due to artifact；TC = less than 50% rare trials remaining after artifact rejection；ACC = total accuracy lower than 75%。逐人：6 ACC,TC；9 AR,TC；10 ACC,TC；30 AR,TC；35 TC；40 AR,TC。",
+  "_download_provenance": {
+    "source": "OSF etdkz / P3 Raw Data and Scripts Only",
+    "osf_url": "https://osf.io/etdkz/",
+    "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); credit as: ERP CORE by Emily S. Kappenman and Steven J. Luck",
+    "download_date": "2026-09-05",
+    "n_files": 239,
+    "total_bytes": 2829795438,
+    "per_file_sha256_verified_against": "OSF api extra.hashes.sha256, 239/239 match"
+  }
+}

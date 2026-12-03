@@ -1,0 +1,3 @@
+-r requirements-eeg.txt
+mne-icalabel==0.9.0
+torch==2.9.1
